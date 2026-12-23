@@ -1,0 +1,92 @@
+{
+  "intact": {
+    "cooler": 0.97281,
+    "valve": 0.92924,
+    "pump": 0.87327,
+    "accumulator": 0.60856
+  },
+  "PS1": {
+    "cooler": 0.98115,
+    "valve": 0.47802,
+    "pump": 0.41359,
+    "accumulator": 0.34116
+  },
+  "PS2": {
+    "cooler": 0.98115,
+    "valve": 0.57658,
+    "pump": 0.35185,
+    "accumulator": 0.60606
+  },
+  "PS3": {
+    "cooler": 0.97281,
+    "valve": 0.56228,
+    "pump": 0.14493,
+    "accumulator": 0.42558
+  },
+  "PS4": {
+    "cooler": 0.97726,
+    "valve": 0.93065,
+    "pump": 0.90023,
+    "accumulator": 0.55819
+  },
+  "PS5": {
+    "cooler": 0.97309,
+    "valve": 0.91311,
+    "pump": 0.88072,
+    "accumulator": 0.39947
+  },
+  "PS6": {
+    "cooler": 0.4107,
+    "valve": 0.93968,
+    "pump": 0.73308,
+    "accumulator": 0.19902
+  },
+  "EPS1": {
+    "cooler": 0.9894,
+    "valve": 0.16915,
+    "pump": 0.69964,
+    "accumulator": 0.25906
+  },
+  "FS1": {
+    "cooler": 0.95414,
+    "valve": 0.59289,
+    "pump": 0.13863,
+    "accumulator": 0.53622
+  },
+  "FS2": {
+    "cooler": 0.72622,
+    "valve": 0.60275,
+    "pump": 0.4562,
+    "accumulator": 0.45678
+  },
+  "TS1": {
+    "cooler": 0.74223,
+    "valve": 0.87494,
+    "pump": 0.87112,
+    "accumulator": 0.35861
+  },
+  "TS2": {
+    "cooler": 0.70179,
+    "valve": 0.87104,
+    "pump": 0.74362,
+    "accumulator": 0.39941
+  },
+  "TS3": {
+    "cooler": 0.98128,
+    "valve": 0.89861,
+    "pump": 0.79623,
+    "accumulator": 0.71451
+  },
+  "TS4": {
+    "cooler": 0.27963,
+    "valve": 0.88462,
+    "pump": 0.52633,
+    "accumulator": 0.24727
+  },
+  "VS1": {
+    "cooler": 0.90516,
+    "valve": 0.93514,
+    "pump": 0.80223,
+    "accumulator": 0.53025
+  }
+}
