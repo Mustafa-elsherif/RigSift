@@ -8,8 +8,8 @@ from .features import extract,NAMES
 
 
 def export():
-    d=np.load(WORK/'cycles.npz')
-    p=np.load(WORK/'predictions.npz')
+    d=dict(np.load(WORK/'cycles.npz'))
+    p=dict(np.load(WORK/'predictions.npz'))
     y=labels(d['profile'])
     _,_,ids=split(d['profile'])
     x=extract(d['x'],d['spread'])
