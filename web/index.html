@@ -1,0 +1,27 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>RigSift · Hydraulic lab</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><strong dir="ltr">▦ RigSift</strong><span class="tag" data-t="tag"></span><a href="https://github.com/Mustafa-elsherif/RigSift">GitHub ↗</a><button id="lang">English</button></nav></header>
+<main><h1 data-t="title"></h1><p data-t="intro"></p>
+<p id="loading" role="status">جارٍ تحميل القياسات…</p>
+<div id="lab" hidden>
+<section class="controls"><label><span data-t="component"></span><select id="head"></select></label>
+<label><span data-t="filter"></span><select id="filter"></select></label>
+<label><span data-t="limit"></span> <b id="percent"></b><input type="range" id="threshold" value="80" min="0" max="100"></label></section>
+<div id="cards" aria-live="polite"></div>
+<div class="line"><h2 data-t="cases"></h2><span id="count"></span><button id="export" data-t="export"></button></div>
+<p id="empty" data-t="empty" hidden></p>
+<div id="detail">
+<section class="panel">
+<div class="line"><label><span data-t="cycle"></span> <select id="cycle"></select></label>
+<label><span data-t="sensor"></span> <select id="sensor"></select></label></div>
+<svg viewBox="0 0 780 220" id="plot" role="img" direction="ltr"></svg>
+<div class="line"><small id="extent"></small><small id="flag"></small></div></section>
+<section><div id="answers"></div>
+<details><summary data-t="why"></summary><p data-t="effect"></p><div id="factors" dir="ltr"></div></details></section></div>
+<section><h2 data-t="compare"></h2><div class="scroll"><table><thead><tr><th data-t="method"></th><th>Macro F1 ↑</th><th data-t="accuracy"></th><th>ECE ↓</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p data-t="explain"></p></section>
+<p data-t="note"></p></div></main>
+<footer>Mustafa ElSherif · <a href="https://doi.org/10.24432/C5CW21">UCI Hydraulic Systems · Helwig et al.</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+<script type="module" src="app.mjs"></script></body></html>

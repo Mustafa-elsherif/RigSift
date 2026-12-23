@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;background:#eef2f1;color:#142c35;font:16px/1.6 system-ui,sans-serif}header,.panel{background:#102c35;color:#f7ffff}
+main,nav,footer{max-width:1100px;margin:auto;padding:18px 4%}
+nav,.line{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav strong{font-size:23px;color:#81f1d3}.tag{margin-inline-end:auto;color:#b0c9c8}a{color:inherit}
+button,select{background:white;border:1px solid #bdcdcf;border-radius:9px;color:#153942;font:inherit;padding:7px 12px;max-width:100%;cursor:pointer}
+button:hover{background:#ccf3ec}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e58939;outline-offset:3px}
+h1{font-size:clamp(28px,4vw,45px);margin:8px 0}h2{font-size:20px;margin:4px 0}
+p{color:#526b70;margin:6px 0 14px}section,.tile{background:white;border:1px solid #d8e0e2;border-radius:15px;padding:18px;margin:12px 0}
+.controls,#cards,#answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.controls select,input{display:block;width:100%;margin-top:6px}input{accent-color:#087c69;height:36px}
+#cards{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{margin:0 0 14px}.tile b,#answers b{display:block;font:600 28px/1.45 system-ui;color:#096b5e}
+#count{margin-inline-end:auto}#export{background:#126657;color:white}.panel .line{justify-content:space-between}
+svg{width:100%;display:block;margin:10px 0;fill:#bfdbda;font:15px system-ui}
+summary{cursor:pointer;color:#086659;margin:14px 0 6px}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:start;white-space:nowrap;padding:10px;border-bottom:1px solid #dae5e4}
+footer{color:#45666d;font-size:14px}#factors{font-family:monospace;overflow-wrap:anywhere}
+@media(max-width:680px){.controls{grid-template-columns:1fr}#cards{grid-template-columns:repeat(2,1fr)}.tag{display:none}nav strong{margin-inline-end:auto}.tile,section{padding:13px}.tile b,#answers b{font-size:21px}#answers{font-size:13px}svg{font-size:20px}.line{gap:7px}#answers{gap:5px}}
