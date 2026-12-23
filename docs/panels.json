@@ -1,0 +1,296 @@
+[
+  {
+    "sensor": "EPS1",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 2523.70831,
+    "std": 207.85677
+  },
+  {
+    "sensor": "EPS1",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 2484.63725,
+    "std": 215.24038
+  },
+  {
+    "sensor": "EPS1",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 2496.12606,
+    "std": 225.72392
+  },
+  {
+    "sensor": "FS1",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 6.25135,
+    "std": 2.98379
+  },
+  {
+    "sensor": "FS1",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 6.22768,
+    "std": 2.97248
+  },
+  {
+    "sensor": "FS1",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 5.9923,
+    "std": 3.08789
+  },
+  {
+    "sensor": "FS2",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 9.841,
+    "std": 0.44728
+  },
+  {
+    "sensor": "FS2",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 9.60375,
+    "std": 0.41889
+  },
+  {
+    "sensor": "FS2",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 9.5357,
+    "std": 0.48473
+  },
+  {
+    "sensor": "PS1",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 161.20856,
+    "std": 15.49095
+  },
+  {
+    "sensor": "PS1",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 160.08902,
+    "std": 15.82603
+  },
+  {
+    "sensor": "PS1",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 160.99337,
+    "std": 16.6442
+  },
+  {
+    "sensor": "PS2",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 109.96443,
+    "std": 47.29844
+  },
+  {
+    "sensor": "PS2",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 109.02231,
+    "std": 46.97927
+  },
+  {
+    "sensor": "PS2",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 109.94687,
+    "std": 47.8634
+  },
+  {
+    "sensor": "PS3",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 1.82348,
+    "std": 0.84616
+  },
+  {
+    "sensor": "PS3",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 1.73974,
+    "std": 0.80606
+  },
+  {
+    "sensor": "PS3",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 1.6978,
+    "std": 0.82427
+  },
+  {
+    "sensor": "PS4",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 2.84144,
+    "std": 4.14023
+  },
+  {
+    "sensor": "PS4",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 2.47443,
+    "std": 4.31693
+  },
+  {
+    "sensor": "PS4",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 2.74319,
+    "std": 4.42874
+  },
+  {
+    "sensor": "PS5",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 9.46629,
+    "std": 0.59722
+  },
+  {
+    "sensor": "PS5",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 9.07752,
+    "std": 0.52358
+  },
+  {
+    "sensor": "PS5",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 9.04001,
+    "std": 0.58584
+  },
+  {
+    "sensor": "PS6",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 9.36854,
+    "std": 0.56954
+  },
+  {
+    "sensor": "PS6",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 8.9974,
+    "std": 0.49936
+  },
+  {
+    "sensor": "PS6",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 8.96196,
+    "std": 0.55836
+  },
+  {
+    "sensor": "TS1",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 41.62339,
+    "std": 8.0202
+  },
+  {
+    "sensor": "TS1",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 46.42087,
+    "std": 7.37912
+  },
+  {
+    "sensor": "TS1",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 47.30779,
+    "std": 8.48261
+  },
+  {
+    "sensor": "TS2",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 46.79602,
+    "std": 7.37125
+  },
+  {
+    "sensor": "TS2",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 51.31182,
+    "std": 6.83974
+  },
+  {
+    "sensor": "TS2",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 52.09216,
+    "std": 7.83495
+  },
+  {
+    "sensor": "TS3",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 44.16669,
+    "std": 7.47604
+  },
+  {
+    "sensor": "TS3",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 48.57042,
+    "std": 6.88783
+  },
+  {
+    "sensor": "TS3",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 49.42683,
+    "std": 7.91673
+  },
+  {
+    "sensor": "TS4",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 36.80942,
+    "std": 8.17483
+  },
+  {
+    "sensor": "TS4",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 41.78793,
+    "std": 7.4628
+  },
+  {
+    "sensor": "TS4",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 42.58362,
+    "std": 8.56141
+  },
+  {
+    "sensor": "VS1",
+    "partition": "test",
+    "seconds": 31080,
+    "mean": 0.59616,
+    "std": 0.0694
+  },
+  {
+    "sensor": "VS1",
+    "partition": "train",
+    "seconds": 81720,
+    "mean": 0.61713,
+    "std": 0.07974
+  },
+  {
+    "sensor": "VS1",
+    "partition": "valid",
+    "seconds": 19500,
+    "mean": 0.62467,
+    "std": 0.09455
+  }
+]
