@@ -21,6 +21,6 @@ class CycleNet(nn.Module):
 
 
 def normalize(x,train):
-    center=x[train].mean((0,2),keepdim=True)
-    scale=x[train].std((0,2),keepdim=True).clip(min=1e-5)
+    center=x[train].mean((0,2),keepdims=True)
+    scale=x[train].std((0,2),keepdims=True).clip(min=1e-5)
     return torch.tensor((x-center)/scale,dtype=torch.float32),center,scale
