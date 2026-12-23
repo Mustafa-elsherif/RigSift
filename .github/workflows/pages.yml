@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24'
-      - run: node --test && mkdir _site && cp web/*.json web/*.mjs web/*.html web/*.css _site/
+      - run: node --test && mkdir _site && cp web/{app,copy,linear,decisions,export,plot}.mjs web/index.html web/style.css web/{linear,metrics,replay}.json _site/
       - run: python -m pip install playwright==1.56.0
       - run: python tests/browser_smoke.py
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
