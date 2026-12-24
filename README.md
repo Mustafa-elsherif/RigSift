@@ -1,12 +1,13 @@
 # RigSift
 
+Follow a recorded CNN decision through a sensor trace and compare it with a linear model running in your browser.
+
 **Which hydraulic test cycles should an engineer review first?**
 
 [Open the lab](https://mustafa-elsherif.github.io/RigSift/) · [Measurements](docs/EVALUATION.md) · [CPU training and MCP](docs/RUNBOOK.md) · [Pilot inquiries](SERVICES.md)
 
-راجع أداء المبرّد والصمام والمضخة والمراكم. غيّر حد الثقة وشاهد عدد الحالات التي ستحتاج مراجعة والأخطاء التي قد تفوتك.
 
-![Arabic dashboard showing the valve review workload and a pressure waveform](docs/images/live.png)
+![English dashboard showing the valve review workload and a pressure waveform](docs/images/live.png)
 
 RigSift classifies the condition observed during a 60-second laboratory cycle. It cannot predict the date of a failure. It has no connection to equipment. The demo replays neural predictions for 518 held-out cycles and computes a second opinion with a trained logistic model in your browser.
 
@@ -51,3 +52,7 @@ Open [localhost](http://127.0.0.1:8080). The bundled evidence and browser requir
 [Data and attribution](docs/DATA.md) · [Security](SECURITY.md) · [MIT code license](LICENSE)
 
 By Mustafa ElSherif. Derived data from Helwig, Pignanelli and Schütze, [UCI Hydraulic Systems](https://doi.org/10.24432/C5CW21), CC BY 4.0.
+
+## Image credit
+
+Photograph · [Pumping station used for hydraulic tests](https://commons.wikimedia.org/wiki/File:Pumping_station_for_hydraulic_testing_%2801%29.jpg) by Georg Pik, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and cropped for display under the same terms. The photograph is illustrative and separate from the benchmark data.

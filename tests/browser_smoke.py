@@ -15,9 +15,11 @@ def exercise(page, width):
     page.set_default_timeout(12000)
     page.goto(f"http://127.0.0.1:{http.server_port}/", wait_until="networkidle")
     page.locator("#lab").wait_for()
+    assert page.locator("html").get_attribute("lang") == "en"
+    assert page.locator("#lang").count() == 0
+    assert page.locator(".field img").evaluate("x=>x.naturalWidth>0")
     assert page.locator("circle").count() == 60
     assert page.locator("#metrics tr").count() == 4
-    page.click("#lang")
     page.select_option("#head", "2")
     page.select_option("#filter", "review")
     page.locator("#threshold").press("Home")
@@ -36,7 +38,6 @@ def exercise(page, width):
     page.locator("#threshold").press("Home")
     for _ in range(8):
         page.locator("#threshold").press("PageUp")
-    page.click("#lang")
     assert page.evaluate("document.documentElement.scrollWidth") <= width
     assert not errors, errors
     if os.getenv("CAPTURE") and width == 1280:

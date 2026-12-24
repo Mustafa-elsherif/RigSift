@@ -1,19 +1,4 @@
 export const copy={
-ar:{
-tag:'مختبر الهيدروليك',title:'أيّ دورات التشغيل تحتاج مراجعة؟',
-intro:'قارن نتائج ٥١٨ دورة اختبار. غيّر حد الثقة لترى عدد الحالات التي ستراجعها والأخطاء المتبقية خارج المراجعة.',
-component:'المكوّن',filter:'عرض الدورات',limit:'راجع ما دون',cases:'دليل الدورة',export:'تنزيل النتائج',empty:'لا توجد دورات تطابق الاختيار. غيّر الفلتر أو حد الثقة.',
-cycle:'الدورة',sensor:'الحساس',why:'كيف اختار النموذج الخطي؟',
-effect:'أقوى ثلاث مساهمات في فرق الدرجات بين الاختيار الأول والثاني. القيم السالبة ترجّح الثاني. هذه علاقات إحصائية وليست أسباب أعطال.',
-compare:'مقارنة النماذج على كل دورات الاختبار',method:'النموذج',accuracy:'الدقة ↑',
-explain:'يقيس Macro F1 الأداء بوزن متساوٍ لكل فئة. يقيس ECE الفجوة بين الثقة والدقة. في الحالتين تُستخدم كل دورات الاختبار.',
-note:'بيانات تجريبية تاريخية. نتائج الشبكة العصبية محفوظة، ويعمل النموذج الخطي داخل المتصفح. لا تستخدم النتائج للتحكم في المعدات أو تحديد موعد العطل.',
-heads:['المبرّد %','الصمام %','تسرّب المضخة','ضغط المراكم (بار)'],
-filters:['الكل','ثقة منخفضة','أخطاء الشبكة','اختلاف النموذجين','غير مستقرة'],
-cards:['للمراجعة','أخطاء خارج المراجعة','دقة غير المُراجَع','اختلاف النموذجين'],
-answers:['الفعلي','الشبكة CNN','الخطي'],flags:['غير مستقرة','مستقرة'],pump:['لا يوجد','ضعيف','شديد'],
-models:['توزيع التدريب','انحدار لوجستي','أشجار Extra Trees','شبكة CNN معايرة']},
-en:{
 tag:'Hydraulic lab',title:'Which cycles need a second look?',
 intro:'Review 518 held-out cycles. Move the confidence threshold to see the workload and the errors that would escape review.',
 component:'Component',filter:'Show cycles',limit:'Review below',cases:'Cycle evidence',export:'Export results',empty:'No matching cycles. Change the filter or threshold.',
@@ -26,5 +11,4 @@ heads:['Cooler %','Valve %','Pump leakage','Accumulator (bar)'],
 filters:['All','Low confidence','CNN errors','Disagreement','Unstable'],
 cards:['Review queue','Missed errors','Retained accuracy','Disagreements'],
 answers:['Observed','CNN','Linear'],flags:['Unstable','Stable'],pump:['None','Weak','Severe'],
-models:['Class prior','Logistic regression','Extra Trees','Calibrated CNN']}
-};
+models:['Class prior','Logistic regression','Extra Trees','Calibrated CNN']};

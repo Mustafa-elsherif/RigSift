@@ -17,7 +17,7 @@ function item(label,value){
 }
 function start(data,models,metrics){
   const keys=Object.keys(data.targets),modes=['all','review','errors','split','unstable'];
-  let ar=true,rows,visible,j,key,t;
+  let rows,visible,j,key,t;
   const threshold=()=>Number($('threshold').value)/100;
   const units=['bar','W','L/min','°C','mm/s'];
   select('sensor',data.traces.map((v,i)=>v+' · '+units[i]));
@@ -60,16 +60,12 @@ function start(data,models,metrics){
     filter();
   }
   function language(){
-    document.documentElement.dir=ar?'rtl':'ltr';
-    document.documentElement.lang=ar?'ar':'en';
-    t=ar?copy.ar:copy.en;
-    $('lang').textContent=ar?'English':'العربية';
+    t=copy;
     document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);
     select('head',t.heads);
     select('filter',t.filters,modes);
     head();
   }
-  $('lang').onclick=()=>{ar=!ar;language()};
   $('head').onchange=head;
   $('filter').onchange=filter;
   $('threshold').oninput=filter;
@@ -81,4 +77,4 @@ function start(data,models,metrics){
 }
 Promise.all(['replay','linear','metrics'].map(async name=>{
   const r=await fetch(name+'.json');if(!r.ok)throw Error();return r.json();
-})).then(args=>start(...args)).catch(()=>$('loading').textContent='تعذّر تحميل القياسات · Data unavailable');
+})).then(args=>start(...args)).catch(()=>$('loading').textContent='Data unavailable. Check your connection and reload.');
