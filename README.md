@@ -20,6 +20,8 @@ RigSift classifies the condition observed during a 60-second laboratory cycle. I
 
 Macro F1 on 29 held-out combinations of component states. Bold marks the highest result per component.
 
+![No single model wins everywhere. Macro F1 on 29 unseen combinations of faults.](docs/diagrams/results.webp)
+
 | Component | Class prior | Logistic | Extra Trees | Temporal CNN |
 |---|---:|---:|---:|---:|
 | Cooler | 0.1115 | 0.9713 | **0.9830** | 0.9728 |
@@ -42,6 +44,8 @@ python -m http.server 8080 --bind 127.0.0.1 --directory web
 Open [localhost](http://127.0.0.1:8080). The bundled evidence and browser require no training environment or API keys. Use the [runbook](docs/RUNBOOK.md) for live local CNN inference, retraining, DuckDB and the four read-only MCP tools.
 
 ## Engineering
+
+![How it works. 95,917,500 readings: Streamed into one-second means and deviations. Audit: Missing steps, repeats and mixed-up splits. Temporal CNN: One encoder, four components. Calibration: For each component on its own (Unsure: sent for review). Review list: The cycles that an engineer should open first.](docs/diagrams/how-it-works.webp)
 
 - Stream **95,917,500** physical readings into aligned means and within-second deviations.
 - Audit **1,852,200** sensor-second records with DuckDB and Parquet. Check missing time steps, duplicates and split membership.
